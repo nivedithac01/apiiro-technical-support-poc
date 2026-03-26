@@ -1,0 +1,30 @@
+[
+  {
+    "endpoint": "/v1/status",
+    "method": "GET",
+    "response_code": 200,
+    "response_time_ms": 45,
+    "body": {"status": "healthy", "version": "3.2.1"}
+  },
+  {
+    "endpoint": "/v1/scans",
+    "method": "GET",
+    "response_code": 200,
+    "response_time_ms": 1200,
+    "body": {"total": 142, "in_progress": 3, "completed": 139}
+  },
+  {
+    "endpoint": "/v1/integrations/github",
+    "method": "GET",
+    "response_code": 401,
+    "response_time_ms": 12,
+    "body": {"error": "unauthorized", "message": "Token expired"}
+  },
+  {
+    "endpoint": "/v1/policies",
+    "method": "POST",
+    "response_code": 500,
+    "response_time_ms": 5200,
+    "body": {"error": "internal_error", "message": "Database connection timeout"}
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-03-25T14:22:00Z",
+    "severity": "critical",
+    "source": "github-integration",
+    "message": "GitHub webhook delivery failed: 401 Unauthorized - token expired for org apiiro-prod"
+  },
+  {
+    "timestamp": "2026-03-25T14:18:00Z",
+    "severity": "error",
+    "source": "ci-cd-pipeline",
+    "message": "Pipeline build #4521 failed: Docker image pull timeout from registry.example.com after 120s"
+  },
+  {
+    "timestamp": "2026-03-25T14:15:00Z",
+    "severity": "warning",
+    "source": "aws-cloud",
+    "message": "AWS S3 latency spike detected in us-east-1: p99 response time 3200ms (threshold 2000ms)"
+  },
+  {
+    "timestamp": "2026-03-25T14:10:00Z",
+    "severity": "error",
+    "source": "rest-api",
+    "message": "REST API endpoint /v1/scans returned 500 Internal Server Error for customer tenant cx-4892"
+  },
+  {
+    "timestamp": "2026-03-25T14:05:00Z",
+    "severity": "warning",
+    "source": "gitlab-integration",
+    "message": "GitLab SCM sync delay: repository mirror for project-alpha last synced 45 minutes ago (threshold 15m)"
+  },
+  {
+    "timestamp": "2026-03-25T14:00:00Z",
+    "severity": "info",
+    "source": "grafana-monitor",
+    "message": "Grafana dashboard refresh completed: 12 panels updated, all data sources healthy"
+  },
+  {
+    "timestamp": "2026-03-25T13:55:00Z",
+    "severity": "error",
+    "source": "kubernetes",
+    "message": "Pod apiiro-scanner-7b8d4 CrashLoopBackOff in namespace production: OOMKilled (memory limit 512Mi)"
+  },
+  {
+    "timestamp": "2026-03-25T13:50:00Z",
+    "severity": "warning",
+    "source": "database",
+    "message": "PostgreSQL connection pool exhaustion warning: 45/50 connections in use for analytics-db"
+  }
+]
